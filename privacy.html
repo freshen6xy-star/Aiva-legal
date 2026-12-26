@@ -1,79 +1,49 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Aiva Bot — Privacy Policy</title>
-  <style>
-    :root {
-      color-scheme: dark;
-      --bg: #0f1014;
-      --card: #171920;
-      --text: #e8eaed;
-      --muted: #a6adbb;
-      --accent: #ef4444;
-      --border: #2a2e3a;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      padding: 32px 18px;
-      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-    }
-    main {
-      max-width: 780px;
-      margin: 0 auto;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 28px 24px;
-    }
-    h1 { margin: 0 0 6px; font-size: 1.8rem; }
-    .meta { color: var(--muted); font-size: 0.92rem; margin-bottom: 24px; }
-    h2 {
-      margin-top: 24px;
-      margin-bottom: 8px;
-      font-size: 1.15rem;
-      color: #ffffff;
-      border-left: 3px solid var(--accent);
-      padding-left: 10px;
-    }
-    p, li { color: var(--text); }
-    ul { padding-left: 20px; }
-    a { color: #f87171; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aiva Bot — Privacy Policy</title>
+<style>
+  :root{color-scheme:light dark}
+  body{font-family:system-ui,sans-serif;line-height:1.6;max-width:720px;margin:auto;padding:24px}
+  h1,h2{line-height:1.25} h2{margin-top:32px;font-size:1.2rem} a{color:#9333ea}
+</style>
 </head>
 <body>
-  <main>
-    <h1>Privacy Policy — Aiva Bot</h1>
-    <div class="meta">Effective Date: December 25, 2026 &bull; Maintainer: freshen6xy-star</div>
+<h1>Privacy Policy — Aiva Bot</h1>
+<p>Effective Date: December 26, 2026 • Maintainer: freshen6xy-star</p>
 
-    <h2>1. Information We Collect</h2>
-    <p>Aiva Bot collects only the data needed to deliver its Discord features:</p>
-    <ul>
-      <li>Discord identifiers (User IDs, Guild/Server IDs, Channel IDs, and Role IDs where configured).</li>
-      <li>Server settings such as welcome/greet configurations, embed templates, and command preferences.</li>
-      <li>XP, levels, and virtual coin balances.</li>
-      <li>Command metadata required to process interactions and moderation or utility actions.</li>
-    </ul>
+<h2>1. Information We Collect</h2>
+<ul>
+  <li>Discord identifiers (user, server, channel and role IDs).</li>
+  <li>Server settings such as welcome messages, embed templates and command preferences.</li>
+  <li>Activity stats: message counts, voice minutes, invites, XP, levels, virtual coin balances, game data and chat pet points.</li>
+  <li>Information you or server staff enter: warnings, moderation notes, AFK reasons, reminders, polls, birthdays and marriages.</li>
+</ul>
 
-    <h2>2. Message Content</h2>
-    <p>Aiva Bot reads message content to run prefix commands, award XP, and create ticket transcripts, which are sent to the user by DM. We do not store message content or use it to train AI models.</p>
+<h2>2. Message Content</h2>
+<p>Aiva reads message content to run commands and typing games, apply automod filters, award XP, create server logs and create ticket transcripts.</p>
+<ul>
+  <li>If server staff enable logging, the content of deleted and edited messages is posted to that server’s log channels.</li>
+  <li>When a ticket is closed, its transcript is sent to the ticket creator by DM.</li>
+  <li>We do not keep a database of chat messages and do not use them to train AI models.</li>
+</ul>
 
-    <h2>3. How We Use Data</h2>
-    <p>Collected data is used strictly to run and maintain Aiva Bot, prevent abuse, and troubleshoot errors. We do not sell, rent, or trade user data to third parties.</p>
+<h2>3. How We Use Data</h2>
+<p>Data is used to run and maintain Aiva, prevent abuse and troubleshoot errors. We do not sell or rent user data.</p>
 
-    <h2>4. Data Storage &amp; Retention</h2>
-    <p>Configuration, XP, and coin data is retained while Aiva Bot is active on a server or until deletion is requested. Temporary logs or caches are rotated or cleared automatically.</p>
+<h2>4. Third-Party Services</h2>
+<p>Aiva runs on Discord. Music searches and links are sent to a third-party Lavalink music server to play audio.</p>
 
-    <h2>5. Data Deletion &amp; Rights</h2>
-    <p>Server administrators can reset configurations or remove Aiva Bot from their server at any time. To request manual deletion of stored server or user data, contact the maintainer via the <a href="https://discord.gg/eHxVM3BNbS">support server</a> or GitHub (<a href="https://github.com/freshen6xy-star">freshen6xy-star</a>).</p>
+<h2>5. Data Storage &amp; Retention</h2>
+<p>Data is kept while Aiva is active on a server or until deletion is requested. Messages already posted in Discord log channels or DMs stay there until deleted in Discord. Temporary caches are cleared automatically.</p>
 
-    <h2>6. Changes to This Policy</h2>
-    <p>This policy may be updated periodically. The effective date at the top reflects the latest revision.</p>
-  </main>
+<h2>6. Data Deletion &amp; Rights</h2>
+<p>Server administrators can reset settings or remove Aiva at any time. To see or delete your data, contact us through the <a href="https://discord.gg/eHxVM3BNbS">support server</a> or <a href="https://github.com/freshen6xy-star">GitHub</a>.</p>
+
+<h2>7. Changes to This Policy</h2>
+<p>This policy may be updated. The effective date shows the latest version.</p>
+<p><a href="tos.html">Terms of Service</a></p>
 </body>
 </html>
